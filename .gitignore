@@ -1,0 +1,5 @@
+# Godot editor/import cache
+.godot/
+
+# Local engine archive (not part of the game source)
+Godot_*.zip
